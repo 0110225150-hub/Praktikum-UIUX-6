@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+header{
+    background-color: rgb(46, 116, 49);
+    height: 15vh;
+    line-height: 15vh;
+    border: 1px solid black;
+}
+main{
+    display: flex;
+    height: 70vh;
+    line-height: 15vh;
+}
+article{
+    flex: 3;
+    order: 2;
+    background-color: rgb(255, 255, 255);
+    border: 1.5px solid black;
+}
+aside{
+    flex: 1;
+    background-color: rgb(131, 240, 164);
+    order: 3;
+    border: 1px solid black;
+}
+nav{
+    flex: 1;
+    background-color: rgb(119, 187, 122);
+    order: 1;
+    border: 1px solid black;
+}
+footer{
+    background-color: rgb(46, 116, 49);
+    height: 15vh;
+    line-height: 15vh;  
+    border: 1px solid black;
+}
